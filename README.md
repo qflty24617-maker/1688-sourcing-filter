@@ -53,6 +53,8 @@ npm start -- --keyword "手机支架" --need 10 --out ./out
        ./out/result-2026-12-28T10-15-33.csv
 ```
 
+**在线看一份完整输出**：[样例页](https://qflty24617-maker.github.io/1688-sourcing-filter/) — 18 个候选、3 个通过、4 条被拒原因，可展开原始 JSON。
+
 ## 参数
 
 | 参数 | 默认 | 说明 |
