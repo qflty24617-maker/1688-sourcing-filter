@@ -133,3 +133,5 @@ npm start -- --keyword "phone stand" --need 10
 
 Built by **Jack** — automation for e-commerce ops (listing pipelines, scrapers, RPA, internal consoles).
 Telegram: [@jack_studio_cn](https://t.me/jack_studio_cn)
+
+**Other open-source bits:** [playwright-rc-select](https://github.com/qflty24617-maker/playwright-rc-select) — dependable Ant Design / rc-select automation for Playwright (virtual lists, portalled panels, Turkish text, verified read-back). [Live demo](https://qflty24617-maker.github.io/playwright-rc-select/).
