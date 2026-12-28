@@ -1,0 +1,48 @@
+{
+  "keyword": "手机支架",
+  "rules": {
+    "minStock": 1,
+    "requireBlankBrand": true
+  },
+  "scanned": 18,
+  "kept": 3,
+  "results": [
+    {
+      "offerId": 682341059876,
+      "title": "手机支架桌面懒人折叠伸缩多功能铝合金",
+      "shop": "深圳某某数码配件厂",
+      "url": "https://detail.1688.com/offer/682341059876.html",
+      "moq": 1,
+      "stock": 3023,
+      "brand": "",
+      "inspectedAt": "2026-12-28T10:15:12.482Z"
+    },
+    {
+      "offerId": 690112378455,
+      "title": "磁吸手机支架车载出风口重力感应",
+      "shop": "东莞某某五金制品",
+      "url": "https://detail.1688.com/offer/690112378455.html",
+      "moq": 1,
+      "stock": 860,
+      "brand": "",
+      "inspectedAt": "2026-12-28T10:15:27.915Z"
+    },
+    {
+      "offerId": 675443201988,
+      "title": "折叠手机支架追剧桌面便携",
+      "shop": "义乌某某日用品",
+      "url": "https://detail.1688.com/offer/675443201988.html",
+      "moq": 1,
+      "stock": 15400,
+      "brand": "",
+      "inspectedAt": "2026-12-28T10:15:41.207Z"
+    }
+  ],
+  "notes": [
+    "候选 42 个",
+    "跳过 701238845512：起批 2 件",
+    "跳过 665120034478：有品牌：Baseus",
+    "跳过 712003998821：无库存",
+    "跳过 702334112900：MOQ 未识别"
+  ]
+}
