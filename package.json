@@ -1,0 +1,29 @@
+{
+  "name": "1688-sourcing-filter",
+  "version": "0.1.0",
+  "description": "Filter 1688.com search results down to suppliers that actually work for dropshipping: 1-piece MOQ, in stock, no brand lock. Playwright + Node, read-only.",
+  "type": "module",
+  "bin": {
+    "1688-filter": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "demo": "node src/index.mjs --keyword \"手机支架\" --need 5 --out ./out"
+  },
+  "keywords": [
+    "1688",
+    "sourcing",
+    "playwright",
+    "scraper",
+    "dropshipping",
+    "ecommerce",
+    "automation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
